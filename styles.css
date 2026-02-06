@@ -1,0 +1,87 @@
+body {
+  background: linear-gradient(135deg, #0f001a, #1a0033);
+  color: #f0f0ff;
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 20px;
+  min-height: 100vh;
+}
+
+.card {
+  background: rgba(20, 20, 45, 0.9);
+  padding: 25px;
+  border-radius: 18px;
+  max-width: 380px;
+  margin: 0 auto;
+  text-align: center;
+  box-shadow: 0 0 35px rgba(0, 255, 200, 0.25);
+  border: 1px solid rgba(0, 255, 200, 0.3);
+}
+
+h1 {
+  color: #00ffcc;
+  text-shadow: 0 0 18px #00ffccaa;
+  margin: 0 0 15px;
+  font-size: 2.4em;
+}
+
+h2 {
+  color: #ff00cc;
+  text-shadow: 0 0 12px #ff00cc88;
+  margin: 25px 0 10px;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 20px;
+}
+
+li {
+  background: rgba(0, 255, 200, 0.08);
+  margin: 8px 0;
+  padding: 12px;
+  border-radius: 10px;
+  border: 1px solid rgba(0, 255, 200, 0.3);
+  font-size: 17px;
+}
+
+.boton {
+  display: block;
+  background: linear-gradient(90deg, #00ff88, #00ccff);
+  color: black;
+  padding: 16px;
+  border-radius: 50px;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 1.3em;
+  margin: 25px 0;
+  box-shadow: 0 0 25px rgba(0, 255, 136, 0.6);
+}
+
+.boton:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 40px rgba(0, 255, 136, 0.9);
+}
+
+.numero {
+  color: #88ddff;
+  margin-top: 20px;
+  font-size: 1.1em;
+}
+
+.logo, .producto {
+  width: 100%;
+  max-width: 320px;
+  border-radius: 14px;
+  margin: 20px auto;
+  display: block;
+  box-shadow: 0 10px 30px rgba(0, 255, 200, 0.35);
+}
+
+hr {
+  border: 0;
+  height: 2px;
+  background: linear-gradient(to right, transparent, #00ffcc, transparent);
+  margin: 35px 0;
+}
